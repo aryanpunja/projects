@@ -1,6 +1,10 @@
 # ExamForge
 
-A vibe coded project: turn a PDF or an image of study material into a practice set, a timed test or a GATE-style paper.
+Turn a PDF or an image of study material into a practice set, a timed test or a GATE-style paper.
+
+## Why I built it
+
+The idea came to me when I realized that theoretical material is best retained when you actively recall it in an exam-like environment.
 
 ## Features
 
